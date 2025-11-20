@@ -3,10 +3,8 @@ using namespace std;
 
 int main() {
     cout << "Hello Conflict" << endl;
-    cout << "srhererhe" << endl;
+    cout << "" << endl;
 
-    //ktkdtjdtd
-
-    //????
+    
     return 0;
 }
