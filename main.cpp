@@ -5,6 +5,6 @@ int main() {
     cout << "Hello Conflict" << endl;
     
     cout << "Nhanh con thich gay su" << endl;
-    //nhu con cac
+    //2.1356551315
     return 0;
 }
