@@ -6,6 +6,10 @@ int main() {
     
     cout << "Nhanh con thich gay su" << endl;
 
+
+
+
+    
     //biet cái con mẹ hgif
     return 0;
 }
