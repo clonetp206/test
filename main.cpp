@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     cout << "Hello Conflict" << endl;
-    cout << "nhìn caon ;" << endl;
+    cout << "Nhanh con thich gay su ;" << endl;
 
     
     return 0;
