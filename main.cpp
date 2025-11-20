@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    // Cho nay se them code sau
+    cout << "Hello Bro" << endl;
     return 0;
 }
