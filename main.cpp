@@ -5,13 +5,6 @@ int main() {
     cout << "Hello Conflict" << endl;
     
     cout << "Nhanh con thich gay su" << endl;
-
-    //bietcaideogi
-
-
-
-    
-    //biet cái con mẹ hgif
-    //test committt
+    //2.13565513151
     return 0;
 }
