@@ -6,9 +6,9 @@ int main() {
     
     cout << "Nhanh con thich gay su" << endl;
 
-    //bietcaideogi
+    //bietcaisdeogi
 
-
+    //yiyti
 
     
     //biet cái con mẹ hgif
