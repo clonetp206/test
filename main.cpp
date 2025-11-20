@@ -8,9 +8,7 @@ int main() {
 
     //bietcaideogi
 
-
-    
-
+//ạcbkh,fkab
     //hmgjgfgdghh
     
     //biet cái con mẹ hgif
