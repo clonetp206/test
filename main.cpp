@@ -6,6 +6,6 @@ int main() {
     
     cout << "Nhanh con thich gay su" << endl;
 
-    //test commit
+    //test committt
     return 0;
 }
